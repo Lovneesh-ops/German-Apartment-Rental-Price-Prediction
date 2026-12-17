@@ -38,7 +38,7 @@ The median baseline has the lowest RMSE and gradient boosting has the lowest MAE
 ### Google Colab
 
 1. Download and extract `immo\_data.csv` from the Kaggle dataset link.
-2. Download `Ref\_Lovnesh\_B198(c5\_c8\_c9)\_End\_to\_End\_Data\_Science.ipynb` from this repository.
+2. Download `B198(c5\_c8\_c9)\_End\_to\_End\_Data\_Science.ipynb` from this repository.
 3. Open [Google Colab](https://colab.research.google.com/) and upload the notebook.
 4. Select **Runtime > Run all**.
 5. When the upload prompt appears, select `immo\_data.csv`.
